@@ -87,7 +87,7 @@ const portfolio = {
 
   stats: [
     { value: '2+', label: 'Years of experience' },
-    { value: '8', label: 'Projects built' },
+    { value: '9', label: 'Projects built' },
     { value: '5', label: 'Companies worked with' },
     { value: '12', label: 'Certifications' },
   ],
@@ -188,7 +188,7 @@ const portfolio = {
         'Bookings, orders, wallet payments, installment plans and seller payouts with Laravel and MySQL',
         'MyFatoorah payment integration and role-based access control',
         'Removed N+1 queries and repeated SQL on catalog, cart and order APIs',
-        'LMS platform with NestJS, TypeORM and PostgreSQL: JWT auth, Swagger docs and Jest tests',
+        'LMS for a Saudi health training center with NestJS, TypeORM and PostgreSQL: checkout, live learning and protected video',
       ],
     },
     {
@@ -263,6 +263,28 @@ const portfolio = {
       ],
       github: null,
       live: 'https://to-nine.sa/',
+      featured: true,
+    },
+    {
+      id: 'dr-abdullah-lms',
+      title: 'Dr. Abdullah Health Training Center — LMS (In Development)',
+      category: 'Backend',
+      type: 'Professional Work · Sahl Solutions',
+      period: 'Nov 2026 – Present',
+      description:
+        'Learning platform for a Saudi health training center. I work as a backend developer on the team building the APIs behind its mobile app, website and admin dashboard.',
+      highlights: [
+        'Mobile cart and checkout: coupons, VAT, required trainee documents, cash orders and pre-payment checks',
+        'Live learning, course player, quizzes, certificates and resume points',
+        'Protected video: signed HLS links, one active stream per account, watermarks and private file storage',
+        'Per-device login sessions with refresh-token rotation and rate limiting',
+        'Push notification targets and triggers, and home pages managed from the dashboard',
+        'TypeORM migrations, Jest tests, Swagger docs and English/Arabic API messages',
+      ],
+      tech: ['NestJS', 'TypeScript', 'PostgreSQL', 'TypeORM', 'Passport JWT', 'Bunny Stream', 'Swagger', 'Jest', 'i18n'],
+      github: null,
+      live: 'https://dakhtc.com/',
+      liveLabel: 'Client Website',
       featured: true,
     },
     {

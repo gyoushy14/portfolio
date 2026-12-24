@@ -126,7 +126,7 @@ export default function ProjectCard({ project }) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-slate-600 transition-colors duration-300 ease-in-out hover:text-emerald-600 dark:text-slate-300 dark:hover:text-emerald-400"
               >
-                Live Demo
+                {project.liveLabel ?? 'Live Demo'}
                 <ArrowUpRight
                   size={15}
                   className="transition-transform duration-300 ease-in-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
