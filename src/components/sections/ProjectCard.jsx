@@ -58,12 +58,12 @@ export default function ProjectCard({ project }) {
           {[project.type, project.period].filter(Boolean).join(' · ')}
         </p>
 
-        <p className="mt-3 line-clamp-2 flex-1 text-sm leading-relaxed text-slate-600 group-hover:line-clamp-none dark:text-slate-400">
+        <p className="mt-3 line-clamp-2 flex-1 pointer-coarse:line-clamp-none text-sm leading-relaxed text-slate-600 group-hover:line-clamp-none dark:text-slate-400">
           {project.description}
         </p>
 
         {visibleHighlights.length > 0 && (
-          <ul className="mt-4 hidden space-y-2 group-hover:block">
+          <ul className="mt-4 space-y-2">
             {visibleHighlights.map((highlight) => (
               <li
                 key={highlight}

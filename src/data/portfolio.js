@@ -8,11 +8,11 @@ const portfolio = {
     name: 'Mahmoud Mohamed',
     alias: 'Mahmoud Elgyuoshi',
     role: 'Backend Developer',
-    roles: ['Backend Developer', 'Laravel Developer', 'Node.js Developer'],
+    roles: ['Backend Developer', 'Laravel Developer', 'Node.js & NestJS Developer'],
     tagline: 'Building scalable systems, clean APIs, and reliable backends.',
     availability: 'Available for backend opportunities',
     summary:
-      'Backend Developer with 2+ years of hands-on experience designing and shipping scalable REST APIs and server-side systems using Laravel, Node.js, and MongoDB. Production experience across healthcare (MedicaSpace) and commercial platforms, with strong command of clean architecture, Design Patterns, and database optimization. Passionate about writing maintainable, well-structured code and translating business requirements into reliable technical solutions.',
+      'Backend Developer with 2+ years of experience building REST APIs with Laravel, NestJS and Node.js on MySQL and PostgreSQL. I work on two production platforms: MedicaSpace, a medical networking platform, and To Nine Party, a Saudi events marketplace. Most of my work is payments and subscriptions, role-based access control, and removing slow queries, backed by automated tests.',
     email: 'elgyuoshy@gmail.com',
     phone: '+201030897704',
     location: 'Suez, Egypt',
@@ -63,7 +63,7 @@ const portfolio = {
       lines: [
         { type: 'comment', text: '# whoami' },
         { type: 'command', text: 'mahmoud --stack' },
-        { type: 'output', text: 'Laravel · Node.js · Express · MongoDB · MySQL' },
+        { type: 'output', text: 'Laravel · NestJS · Node.js · MySQL · PostgreSQL' },
         { type: 'command', text: 'mahmoud --focus' },
         { type: 'output', text: 'REST APIs · Clean Architecture · Design Patterns' },
         { type: 'command', text: 'mahmoud --status' },
@@ -79,7 +79,7 @@ const portfolio = {
     {
       icon: 'GraduationCap',
       label: 'Education',
-      value: 'B.Sc. IT — New Cairo Technology University',
+      value: 'B.Tech IT (in progress) — New Cairo Technological University',
     },
     { icon: 'Briefcase', label: 'Currently', value: 'Backend Developer @ Sahl Solutions' },
     { icon: 'ShieldCheck', label: 'Military', value: 'Exempted' },
@@ -87,7 +87,7 @@ const portfolio = {
 
   stats: [
     { value: '2+', label: 'Years of experience' },
-    { value: '8', label: 'Projects shipped' },
+    { value: '8', label: 'Projects built' },
     { value: '5', label: 'Companies worked with' },
     { value: '12', label: 'Certifications' },
   ],
@@ -98,7 +98,7 @@ const portfolio = {
       icon: 'Server',
       items: [
         'Laravel (PHP)',
-        'Nest.js',
+        'NestJS',
         'Node.js',
         'Express.js',
         'TypeScript',
@@ -106,6 +106,7 @@ const portfolio = {
         'JWT Auth',
         'Passport.js',
         'RBAC',
+        'Payment Integration (Stripe, MyFatoorah)',
         'Webhooks (HMAC)',
         'Rate Limiting',
         'PHP',
@@ -182,15 +183,27 @@ const portfolio = {
       company: 'Sahl Solutions',
       companyUrl: null,
       description:
-        'Developing and maintaining backend systems and RESTful APIs, applying clean architecture and Design Patterns.',
+        'Backend developer on To Nine Party, a Saudi events marketplace in production, and on an LMS platform.',
+      highlights: [
+        'Bookings, orders, wallet payments, installment plans and seller payouts with Laravel and MySQL',
+        'MyFatoorah payment integration and role-based access control',
+        'Removed N+1 queries and repeated SQL on catalog, cart and order APIs',
+        'LMS platform with NestJS, TypeORM and PostgreSQL: JWT auth, Swagger docs and Jest tests',
+      ],
     },
     {
-      period: 'Dec 2024 – Present',
-      role: 'Laravel Backend Developer',
+      period: 'Nov 2024 – Present',
+      role: 'Laravel Backend Developer (Part-time, Remote)',
       company: 'MedicaSpace',
       companyUrl: null,
       description:
-        'Built and maintained RESTful APIs for a multi-sector medical networking platform serving C2C, B2B, and B2C use cases.',
+        'REST APIs for a multi-sector medical networking platform, built with a Service & Repository architecture.',
+      highlights: [
+        'Stripe subscriptions and payments: plan enforcement, dynamic pricing and webhook processing',
+        'JWT authentication and role-based access control for user, staff and admin roles',
+        'Real-time messaging module with chat listing and filtering',
+        'Central attachment service for PDF and image uploads across three modules, with limits and duplicate prevention',
+      ],
     },
     {
       period: 'Sep 2025 – Oct 2025',
@@ -201,7 +214,7 @@ const portfolio = {
         'Delivered coding curriculum to students aged 6–18, strengthening instructional skills and technical communication.',
     },
     {
-      period: 'Mar 2025 – May 2025',
+      period: 'Feb 2025 – Jun 2025',
       role: 'Coding Instructor',
       company: 'Black Horse Courses',
       companyUrl: null,
@@ -229,7 +242,7 @@ const portfolio = {
         'Backend for a Saudi marketplace that connects customers with wedding and party vendors — halls, dresses, makeup, photography and more — with product orders, service bookings, wallets, and customer, vendor and admin apps.',
       highlights: [
         'REST APIs powering the customer app, vendor app and admin dashboard',
-        'Bookings, orders, coupons, wallet payments and installment plans',
+        'Bookings, orders, coupons, wallet payments and installment plans, with MyFatoorah integration',
         'Seller packages, payouts and commission logic',
         'Performance work: removed N+1 queries and cut repeated SQL on catalog, cart and order APIs',
         'OneSignal push notifications and WebP image optimization',
@@ -239,6 +252,7 @@ const portfolio = {
         'PHP',
         'MySQL',
         'Redis',
+        'MyFatoorah',
         'Laravel Sanctum',
         'Spatie Permission',
         'WebSockets',
@@ -268,7 +282,7 @@ const portfolio = {
         'Swagger docs, Docker multi-stage build, Postgres 16, 50 unit + 49 e2e tests',
       ],
       tech: [
-        'Nest.js',
+        'NestJS',
         'TypeScript',
         'PostgreSQL',
         'TypeORM',
@@ -300,7 +314,7 @@ const portfolio = {
         'Modular structure following OOP and MVC principles',
       ],
       tech: ['Node.js', 'Express.js', 'MongoDB', 'JWT', 'REST API', 'MVC'],
-      github: 'https://github.com/gyoushy14',
+      github: null,
       live: null,
       featured: false,
     },
@@ -327,15 +341,16 @@ const portfolio = {
       title: 'MedicaSpace (Production)',
       category: 'Backend',
       type: 'Professional Work',
-      period: 'Dec 2024 – Present',
+      period: 'Nov 2024 – Present',
       description:
         'Multi-sector medical networking platform serving C2C, B2B, and B2C use cases. Built and maintained its RESTful APIs with Laravel using a Service & Repository architecture.',
       highlights: [
-        'RESTful APIs serving C2C, B2B, and B2C flows',
-        'Service & Repository Pattern with clean separation of concerns',
-        'Query optimization and unit-tested business logic',
+        'Stripe subscriptions with plan enforcement, dynamic pricing and webhook processing',
+        'JWT authentication and role-based access for user, staff and admin roles',
+        'Real-time messaging, file attachments and premium notifications modules',
+        'Service & Repository Pattern with query optimization and unit-tested business logic',
       ],
-      tech: ['Laravel', 'PHP', 'MySQL', 'Redis', 'Unit Testing', 'SOLID'],
+      tech: ['Laravel', 'PHP', 'MySQL', 'Stripe', 'JWT', 'Redis', 'Unit Testing', 'SOLID'],
       github: null,
       live: 'https://www.medicaspace.com/',
       featured: true,
@@ -439,9 +454,9 @@ const portfolio = {
 
   education: [
     {
-      degree: 'B.Sc. Information Technology — Networking & Programming',
-      school: 'New Cairo Technology University',
-      period: 'Oct 2025 – Present',
+      degree: 'B.Tech Information Technology — Networking & Programming (in progress)',
+      school: 'New Cairo Technological University',
+      period: 'Oct 2025 – Oct 2029 (expected)',
     },
     {
       degree: 'High Diploma in Programming — IT & Web Development',

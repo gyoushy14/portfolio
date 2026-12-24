@@ -49,6 +49,14 @@ export default function Experience() {
               <p className="mt-3 max-w-3xl leading-relaxed text-slate-600 dark:text-slate-300">
                 {job.description}
               </p>
+
+              {job.highlights?.length > 0 && (
+                <ul className="mt-3 max-w-3xl list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-slate-600 marker:text-emerald-500 dark:text-slate-300">
+                  {job.highlights.map((highlight) => (
+                    <li key={highlight}>{highlight}</li>
+                  ))}
+                </ul>
+              )}
             </motion.li>
           ))}
         </ol>
